@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/celadon-theme/celadon-theme/main/assets/celadon-logo-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/celadon-theme/celadon-theme/main/assets/celadon-logo-light.svg">
-    <img src="https://raw.githubusercontent.com/celadon-theme/celadon-theme/main/assets/celadon-logo-universal.svg" alt="Celadon logo — a crackle-glaze tile" width="120">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/celadon-theme/.github/main/assets/logo/celadon-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/celadon-theme/.github/main/assets/logo/celadon-light.svg">
+    <img src="https://raw.githubusercontent.com/celadon-theme/.github/main/assets/logo/celadon-light.svg" alt="Celadon logo — a faceted ceramic vessel" width="120">
   </picture>
 </p>
 
